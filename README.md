@@ -4,13 +4,13 @@
 
 [Read the paper](manuscript/Staircase7.pdf) · [Download the publication bundle](Staircase7-Publication.zip) · [Browse the Lean theorems](width-seven/AllLengths.lean) · [Proof guide](width-seven/PROOF.md)
 
-We determine the optimal pebbling numbers of both orientations for every length. For $n \\ge 10$ the results are
+We determine the optimal pebbling numbers of both orientations for every length. For $n \ge 10$ the results are
 
 | Graph | Condition | Optimal pebbling number |
 |---|---|---|
 | Unprimed | Even $n$, or $n=11$ or $13$ | $n+2$ |
 | Unprimed | All other odd lengths | $n+3$ |
-| Primed | $n \\equiv 3 \\pmod 4$ | $n+1$ |
+| Primed | $n \equiv 3 \pmod 4$ | $n+1$ |
 | Primed | All other lengths | $n+2$ |
 
 See the [full table and graph definitions](width-seven/README.md) for lengths below ten. The unprimed graph starts with three vertices and the primed graph starts with four.
