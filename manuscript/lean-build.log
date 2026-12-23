@@ -1,0 +1,72 @@
+info: seven: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/64] Built Pebble
+✔ [3/64] Built Pebble:c.o
+✔ [4/64] Built Pebble:shared
+✔ [5/64] Built Fold
+✔ [6/64] Built Fold:c.o
+✔ [7/64] Built Fold:shared
+✔ [8/64] Built Search
+✔ [9/64] Built Search:c.o
+✔ [10/64] Built Search:shared
+✔ [11/64] Built Bridge
+✔ [12/64] Built Bridge:c.o
+✔ [13/64] Built Bridge:shared
+✔ [14/64] Built Direct
+✔ [15/64] Built Direct:c.o
+✔ [16/64] Built Direct:shared
+✔ [17/64] Built Weight
+✔ [18/64] Built Glue
+✔ [19/64] Built Glue:c.o
+✔ [20/64] Built Glue:shared
+✔ [21/64] Built Weight:c.o
+✔ [22/64] Built Weight:shared
+✔ [23/64] Built Finish
+✔ [24/64] Built Finish:c.o
+✔ [25/64] Built Finish:shared
+✔ [26/64] Built Cache
+✔ [27/64] Built Cache:c.o
+✔ [28/64] Built Cache:shared
+✔ [29/64] Built Pieces
+✔ [30/64] Built Walk
+✔ [31/64] Built Walk:c.o
+✔ [32/64] Built Walk:shared
+✔ [33/64] Built Pieces:c.o
+✔ [34/64] Built Pieces:shared
+✔ [35/64] Built Lower
+✔ [36/64] Built Lower:c.o
+✔ [37/64] Built Lower:shared
+✔ [38/64] Built Upper
+✔ [39/64] Built End0_10
+✔ [40/64] Built End1_10
+✔ [41/64] Built End0_11
+✔ [42/64] Built End0_9
+✔ [43/64] Built Check
+✔ [44/64] Built End1_4
+✔ [45/64] Built End1_3
+✔ [46/64] Built End0_4
+✔ [47/64] Built Check:c.o
+✔ [48/64] Built Upper:c.o
+✔ [49/64] Built Check:shared
+✔ [50/64] Built Upper:shared
+✔ [51/64] Built End0_3
+✔ [52/64] Built End1_1
+✔ [53/64] Built End0_1
+✔ [54/64] Built End1_9
+✔ [55/64] Built Tables
+✔ [56/64] Built Basic
+✔ [57/64] Built End0_15
+✔ [58/64] Built Grid
+✔ [59/64] Built Grid:c.o
+✔ [60/64] Built Grid:shared
+✔ [61/64] Built End0_17
+ℹ [62/64] Built Final
+info: ././././Final.lean:103:0: 'exact7' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+ℹ [63/64] Built AllLengths
+info: ././././AllLengths.lean:91:0: 'Grid.allLengths' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././AllLengths.lean:92:0: 'Grid.unprimed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././AllLengths.lean:93:0: 'Grid.primed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././AllLengths.lean:130:0: 'Grid.unprimedFormula' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././AllLengths.lean:131:0: 'Grid.primedFormula' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././AllLengths.lean:132:0: 'Grid.classification' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Build completed successfully.

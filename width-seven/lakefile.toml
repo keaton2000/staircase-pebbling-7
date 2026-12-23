@@ -1,0 +1,116 @@
+name = "seven"
+defaultTargets = ["AllLengths"]
+
+[[lean_lib]]
+name = "Pebble"
+precompileModules = true
+
+[[lean_lib]]
+name = "Fold"
+precompileModules = true
+
+[[lean_lib]]
+name = "Search"
+precompileModules = true
+
+[[lean_lib]]
+name = "Bridge"
+precompileModules = true
+
+[[lean_lib]]
+name = "Finish"
+precompileModules = true
+
+[[lean_lib]]
+name = "Weight"
+precompileModules = true
+
+[[lean_lib]]
+name = "Cache"
+precompileModules = true
+
+[[lean_lib]]
+name = "Walk"
+precompileModules = true
+
+[[lean_lib]]
+name = "Direct"
+precompileModules = true
+
+[[lean_lib]]
+name = "Lower"
+precompileModules = true
+
+[[lean_lib]]
+name = "Tables"
+precompileModules = false
+
+[[lean_lib]]
+name = "Check"
+precompileModules = true
+
+[[lean_lib]]
+name = "Basic"
+precompileModules = false
+
+[[lean_lib]]
+name = "Final"
+precompileModules = false
+
+[[lean_lib]]
+name = "Upper"
+precompileModules = true
+
+[[lean_lib]]
+name = "Grid"
+precompileModules = true
+
+[[lean_lib]]
+name = "AllLengths"
+precompileModules = false
+
+[[lean_lib]]
+name = "End0_1"
+
+[[lean_lib]]
+name = "End1_1"
+
+[[lean_lib]]
+name = "End0_3"
+
+[[lean_lib]]
+name = "End1_3"
+
+[[lean_lib]]
+name = "End0_4"
+
+[[lean_lib]]
+name = "End1_4"
+
+[[lean_lib]]
+name = "End0_9"
+
+[[lean_lib]]
+name = "End1_9"
+
+[[lean_lib]]
+name = "End0_10"
+
+[[lean_lib]]
+name = "End1_10"
+
+[[lean_lib]]
+name = "End0_11"
+
+[[lean_lib]]
+name = "End0_15"
+
+[[lean_lib]]
+name = "End0_17"
+
+[[lean_lib]]
+name = "Glue"
+precompileModules = true
+
+[[lean_lib]]
+name = "Pieces"
